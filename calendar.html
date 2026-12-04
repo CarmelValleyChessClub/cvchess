@@ -556,13 +556,11 @@
           </div>
 
           <h2 class="schedule-title" style="margin-top:2.5rem;">👪 Family Chess Nights</h2>
-          <p class="schedule-sub"><strong style="color:var(--white);">One Friday a month, 5–8pm — all ages, all levels.</strong> 5–6pm beginner instruction with Coach JB, 6–8pm open play. Donation-based, benefiting our youth scholarship fund. First one: <strong style="color:var(--white);">Friday, July 17</strong>.</p>
-          <div class="weekly-event friday" style="margin-top:1rem;"><span class="weekly-event-name">Friday, July 17, 2026</span><span class="weekly-event-time">5:00 – 8:00 PM</span></div>
-          <div class="weekly-event friday" style="margin-top:0.4rem;"><span class="weekly-event-name">Friday, August 14, 2026</span><span class="weekly-event-time">5:00 – 8:00 PM</span></div>
-          <div class="weekly-event friday" style="margin-top:0.4rem;"><span class="weekly-event-name">Friday, September 25, 2026</span><span class="weekly-event-time">5:00 – 8:00 PM</span></div>
-          <div class="weekly-event friday" style="margin-top:0.4rem;"><span class="weekly-event-name">Friday, October 23, 2026</span><span class="weekly-event-time">5:00 – 8:00 PM</span></div>
-          <div class="weekly-event friday" style="margin-top:0.4rem;"><span class="weekly-event-name">Friday, November 20, 2026</span><span class="weekly-event-time">5:00 – 8:00 PM</span></div>
-          <div class="weekly-event friday" style="margin-top:0.4rem;"><span class="weekly-event-name">Friday, December 18, 2026</span><span class="weekly-event-time">5:00 – 8:00 PM</span></div>
+          <p class="schedule-sub"><strong style="color:var(--white);">One Friday a month, 5–8pm — all ages, all levels.</strong> 5–6pm beginner instruction with Coach JB, 6–8pm open play. Donation-based, benefiting the CVCC Youth Chess Scholarship Fund. Next up: <strong style="color:var(--white);">Friday, January 29, 2027</strong>.</p>
+          <div class="weekly-event friday" style="margin-top:1rem;"><span class="weekly-event-name">Friday, January 29, 2027</span><span class="weekly-event-time">5:00 – 8:00 PM</span></div>
+          <div class="weekly-event friday" style="margin-top:0.4rem;"><span class="weekly-event-name">Friday, February 26, 2027</span><span class="weekly-event-time">5:00 – 8:00 PM</span></div>
+          <div class="weekly-event friday" style="margin-top:0.4rem;"><span class="weekly-event-name">Friday, March 26, 2027</span><span class="weekly-event-time">5:00 – 8:00 PM</span></div>
+          <div class="weekly-event friday" style="margin-top:0.4rem;"><span class="weekly-event-name">Friday, April 23, 2027</span><span class="weekly-event-time">5:00 – 8:00 PM</span></div>
           <a href="friday-nights.html" class="btn-primary" style="margin-top:1rem;">About Family Chess Nights →</a>
         </div>
       </div>
@@ -591,6 +589,14 @@
         <div class="closure-card">
           <p class="closure-dates">Dec 19, 2026 – Jan 3, 2027</p>
           <p class="closure-name">Winter Break — Club Closed</p>
+        </div>
+        <div class="closure-card">
+          <p class="closure-dates">Feb 15–19, 2027</p>
+          <p class="closure-name">February Break — Club Closed</p>
+        </div>
+        <div class="closure-card">
+          <p class="closure-dates">Apr 12–19, 2027</p>
+          <p class="closure-name">Spring Break — Club Closed</p>
         </div>
         <div class="closure-card">
           <p class="closure-dates">CUSD Calendar</p>
@@ -677,16 +683,16 @@
       { start: new Date(2026,9,12), end: new Date(2026,9,16), label: 'Fall Break' },
       { start: new Date(2026,10,23), end: new Date(2026,10,27), label: 'Thanksgiving Break' },
       { start: new Date(2026,11,19), end: new Date(2027,0,3), label: 'Winter Break' },
+      { start: new Date(2027,1,15), end: new Date(2027,1,19), label: 'February Break' },
+      { start: new Date(2027,3,12), end: new Date(2027,3,19), label: 'Spring Break' },
     ];
 
     // Family Chess Nights: one Friday a month, all ages, donation-based (youth scholarship fund).
     const FAMILY_CHESS_NIGHTS = [
-      new Date(2026,6,17),  // July 17 — first one
-      new Date(2026,7,14),  // August 14
-      new Date(2026,8,25),  // September 25
-      new Date(2026,9,23),  // October 23
-      new Date(2026,10,20), // November 20
-      new Date(2026,11,18), // December 18
+      new Date(2027,0,29),  // January 29, 2027
+      new Date(2027,1,26),  // February 26, 2027
+      new Date(2027,2,26),  // March 26, 2027
+      new Date(2027,3,23),  // April 23, 2027
     ];
     function isFamilyChessNight(d) {
       return FAMILY_CHESS_NIGHTS.some(md => md.getTime() === d.getTime());
